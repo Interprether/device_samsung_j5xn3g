@@ -1,8 +1,6 @@
 # Inherit from common
 include device/samsung/j5x-common/BoardConfigCommon.mk
 
-LOCAL_PATH := device/samsung/j5xn3g
-
 # Asserts
 TARGET_OTA_ASSERT_DEVICE := j5xnlte,j5xlte,j5xn3g
 
