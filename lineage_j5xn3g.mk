@@ -1,3 +1,6 @@
+# Audio fix (sometimes there is audio playing when in silent mode)
+TARGET_EXCLUDES_AUDIOFX := true
+
 
 # Inherit from common
 $(call inherit-product, device/samsung/j5x-common/lineage.mk)
