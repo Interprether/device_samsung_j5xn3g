@@ -9,3 +9,8 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # Use the RIL wrapper to force config_radio_access_family fallback
 PRODUCT_SYSTEM_PROPERTIES += \
     rild.libpath=/vendor/lib/ril-wrapper.so
+
+
+# Modem subsystem restart policy
+PRODUCT_PROPERTY_OVERRIDES += \
+    persist.sys.ssr.restart_level=RELATED
