@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<list name="netmgr_config">
+   <listitem name="msm8916">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="MSM8916">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="dpm1">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="mdm2">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="msm8936">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="msm8909">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="msm8609">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="msm8916_32">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="msm8916_64">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="msm8916v2">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="248">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="msm8939">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="msm8952">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="msm">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="qcom">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="dpm_2_0">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+   <listitem name="default">
+      <data name="qmi_dpm_enabled" type="int">0</data>
+      <data name="wda_data_format_enabled" type="int">0</data>
+      <data name="use_qmuxd" type="int">1</data>
+      <data name="single_qmux_ch_enabled" type="int">0</data>
+      <data name="single_qmux_ch_conn_id_str" type="string">rmnet0</data>
+      <data name="single_qmux_ch_name" type="string">DATA5_CNTL</data>
+      <data name="rmnet_data_enabled" type="int">0</data>
+      <data name="phys_net_dev" type="string">rmnet0</data>
+      <data name="dataformat_dl_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_dl_pkt" type="int">1</data>
+      <data name="dataformat_agg_dl_size" type="int">2048</data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int">0</data>
+      <data name="dataformat_agg_ul_pkt" type="int">1</data>
+      <data name="dataformat_agg_ul_size" type="int">2048</data>
+   </listitem>
+</list>

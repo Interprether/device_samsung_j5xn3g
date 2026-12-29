@@ -5,7 +5,7 @@ include device/samsung/j5x-common/BoardConfigCommon.mk
 TARGET_OTA_ASSERT_DEVICE := j5xnlte,j5xlte,j5xn3g
 
 # Kernel
-TARGET_KERNEL_VARIANT_CONFIG := msm8916_sec_j5xnlte_eur_defconfig
+TARGET_KERNEL_VARIANT_CONFIG := msm8916_sec_j5x3g_mea_defconfig
 
 # Partition sizes
 BOARD_SYSTEMIMAGE_PARTITION_SIZE    := 2181038080
