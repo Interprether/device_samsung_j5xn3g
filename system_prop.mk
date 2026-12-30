@@ -14,4 +14,5 @@ PRODUCT_PROPERTY_OVERRIDES += \
     persist.radio.multisim.config=dsds \
     ro.telephony.ril.config=simactivation \
     ro.multisim.simslot.count=2 \
+    ro.multisim.audio_follow_default_sim=false \
     persist.radio.poweron_opt=0
